@@ -1,0 +1,5 @@
+stage,users,conversion_from_prev_%,dropoff_from_prev_%,overall_conversion_%
+visit,20000,100.0,0.0,100.0
+product_view,12765,63.82,36.18,63.82
+add_to_cart,5178,40.56,59.44,25.89
+purchase,2051,39.61,60.39,10.26
